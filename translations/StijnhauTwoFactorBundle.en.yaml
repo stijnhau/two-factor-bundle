@@ -1,0 +1,5 @@
+"Two-factor authentication is already enabled.": "Two-factor authentication is already enabled."
+"Two-factor authentication isn't enabled.": "Two-factor authentication isn't enabled."
+"Your setup code expired - scan the QR code again.": "Your setup code expired - scan the QR code again."
+"That code didn't match. Try again.": "That code didn't match. Try again."
+"Too many wrong codes. Please wait a while before trying again.": "Too many wrong codes. Please wait a while before trying again."

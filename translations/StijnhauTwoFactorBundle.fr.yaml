@@ -1,0 +1,5 @@
+"Two-factor authentication is already enabled.": "L'authentification à deux facteurs est déjà activée."
+"Two-factor authentication isn't enabled.": "L'authentification à deux facteurs n'est pas activée."
+"Your setup code expired - scan the QR code again.": "Votre code de configuration a expiré - scannez à nouveau le code QR."
+"That code didn't match. Try again.": "Ce code ne correspond pas. Réessayez."
+"Too many wrong codes. Please wait a while before trying again.": "Trop de codes incorrects. Patientez un peu avant de réessayer."
